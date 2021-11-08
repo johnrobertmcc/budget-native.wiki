@@ -1,4 +1,5 @@
 `~/screens/SignUp`
+# SignUp
 
 An alternative first page the user will see, this screen allows the user to register their email inside of the app's Firebase database.
 
