@@ -1,9 +1,22 @@
-# Screens
+# Login
 
-The screens used on this page can be found below:
+`~/screens/Login`
 
-- Login screen: `~/screens/Login`
-- SignUp screen: `~/screens/SignUp`
-- Dashboard screen: `~/screens/Dashboard`
+The first page that a user will see, the Login page offers the user the ability to log in to an existing account.  If no accounts is found, the user will not be able to log in.
 
-Each screen directory pulls from global styles and global components, and also contains specific `styles.js` files where applicable.
+### Functions
+
+`handleLogin()` - Queries Firebase on submit to check if a user's entered credentials match with an existing user. If no user is found, `false` is returned and the user will be suggested to register a new account or check the spelling on their password.
+
+`useEffect` - If a user is authenticated, the app will redirect the user to the dashboard screen.
+
+
+# SignUp
+An alternative first page the user will see, this screen allows the user to register their email inside of the app's Firebase database.
+
+Functions
+`handleSignUp()` - If the entered confirmation input and the entered password match, this function will register the user inside of the connected Firebase database.
+
+`confirmPassword()` - Returns a boolean depending on if the inputs match.
+
+`useEffect` - If a user is authenticated, the app will redirect the user to the dashboard screen.
