@@ -1,6 +1,6 @@
 There are many components used in this app to compliment the screens while adding to the inherent reusability of React.
 
-#Helpers
+# Helpers
 
 These components are simply used as standalone instances where there is a need to simplify the code.
 
