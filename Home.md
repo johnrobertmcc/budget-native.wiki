@@ -1,5 +1,3 @@
-# budget
-
 Welcome to the budget wiki. The goal of this wiki is to document any screens or functions which may require detailed attention.
 
 There are four goals to this app:
